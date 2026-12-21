@@ -37,3 +37,4 @@ You can sit on chairs, stools, benches, armchairs, and sofas.
 
 ## Feedback / Обратная связь
 Found a bug? Open an [issue](https://github.com) or write in the comments under the video.
+https://www.youtube.com/channel/UCYZXjOI9ZJpk8UIaYbmrP5Q
