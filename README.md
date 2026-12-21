@@ -11,7 +11,7 @@ You can sit on chairs, stools, benches, armchairs, and sofas.
 
 ## Requirements / Требования
 - Minecraft **Beta 1.5_01** (other versions are not supported / другие версии не поддерживаются)
-- **Risugami's ModLoader (`B1.5_01v4`)**: [Download from MCArchive](https://mcarchive.net/mods/modloader?gvsn=b1.5_01) нужен впн для рф!
+- **Risugami's ModLoader (`B1.5_01v4`)**: [Download from MCArchive](https://mcarchive.net/mods/modloader?gvsn=b1.5_01) нужен впн для рф⚠️
 ## Installation / Установка
 1. Download and install **Risugami's ModLoader (`B1.5_01v4`)** for Beta 1.5_01 (remember to delete `META-INF` inside `minecraft.jar`).
 2. Add `FurnitureMod-1.3-b1.5_01.jar` the same way you installed ModLoader (or put it into the `mods` folder, if your setup uses one).
