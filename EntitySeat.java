@@ -1,4 +1,5 @@
 package net.minecraft.src;
+
 import net.minecraft.client.Minecraft;
 import org.lwjgl.input.Keyboard;
 
@@ -86,6 +87,17 @@ public class EntitySeat extends Entity
             return false;
         }
         return Keyboard.isKeyDown(Keyboard.KEY_LSHIFT) || Keyboard.isKeyDown(Keyboard.KEY_SPACE);
+    }
+
+    // Пересадка на другое место: отпускает игрока там, где он сидел,
+    // без переноса в сторону (сразу после этого он сядет на новое место)
+    public void release()
+    {
+        if (riddenByEntity != null)
+        {
+            riddenByEntity.mountEntity(null);
+        }
+        setEntityDead();
     }
 
     // Игрок встаёт и переносится на свободное место рядом с мебелью.

@@ -6,12 +6,12 @@ public class BlockChair extends BlockFurniture
 {
     public BlockChair(int id, int textureIndex)
     {
-        // высота 1.0, отступ 0.125, сиденье на высоте 0.5625
+        // РІС‹СЃРѕС‚Р° 1.0, РѕС‚СЃС‚СѓРї 0.125, СЃРёРґРµРЅСЊРµ РЅР° РІС‹СЃРѕС‚Рµ 0.5625
         super(id, textureIndex, Material.wood, 1.0F, 0.125F, 0.5625F);
     }
 
-    // Границы спинки по метаданным: {minX, minZ, maxX, maxZ}
-    // 0 = игрок смотрел на юг, стул смотрит на север, спинка с южной стороны, и так по кругу
+    // Р“СЂР°РЅРёС†С‹ СЃРїРёРЅРєРё РїРѕ РјРµС‚Р°РґР°РЅРЅС‹Рј: {minX, minZ, maxX, maxZ}
+    // 0 = РёРіСЂРѕРє СЃРјРѕС‚СЂРµР» РЅР° СЋРі, СЃС‚СѓР» СЃРјРѕС‚СЂРёС‚ РЅР° СЃРµРІРµСЂ, СЃРїРёРЅРєР° СЃ СЋР¶РЅРѕР№ СЃС‚РѕСЂРѕРЅС‹, Рё С‚Р°Рє РїРѕ РєСЂСѓРіСѓ
     public static float[] backrest(int meta)
     {
         switch (meta & 3)
@@ -27,16 +27,23 @@ public class BlockChair extends BlockFurniture
         }
     }
 
-    // Запоминаем, куда смотрел игрок при установке.
-    // Если стул не поворачивается, значит в твоей версии метод называется иначе:
-    // посмотри, как он назван в классе BlockPumpkin или BlockFurnace.
+    // Р—Р°РїРѕРјРёРЅР°РµРј, РєСѓРґР° СЃРјРѕС‚СЂРµР» РёРіСЂРѕРє РїСЂРё СѓСЃС‚Р°РЅРѕРІРєРµ.
+    // Р•СЃР»Рё СЃС‚СѓР» РЅРµ РїРѕРІРѕСЂР°С‡РёРІР°РµС‚СЃСЏ, Р·РЅР°С‡РёС‚ РІ С‚РІРѕРµР№ РІРµСЂСЃРёРё РјРµС‚РѕРґ РЅР°Р·С‹РІР°РµС‚СЃСЏ РёРЅР°С‡Рµ:
+    // РїРѕСЃРјРѕС‚СЂРё, РєР°Рє РѕРЅ РЅР°Р·РІР°РЅ РІ РєР»Р°СЃСЃРµ BlockPumpkin РёР»Рё BlockFurnace.
     public void onBlockPlacedBy(World world, int x, int y, int z, EntityLiving entity)
     {
         int dir = MathHelper.floor_double((double)(entity.rotationYaw * 4.0F / 360.0F) + 0.5D) & 3;
         world.setBlockMetadataWithNotify(x, y, z, dir);
+        sinkIntoCarpet(world, x, y, z, dir);
     }
 
-    // Коллизия из двух частей: ножки + сиденье и отдельно спинка
+    // РЎР°РґРёРјСЃСЏ РїРѕ С†РµРЅС‚СЂСѓ СЃРёРґРµРЅСЊСЏ, РїРµСЂРµРґ СЃРїРёРЅРєРѕР№
+    protected float[] seatCenter(int meta)
+    {
+        return rotPoint(meta, 0.5F, 0.4375F);
+    }
+
+    // РљРѕР»Р»РёР·РёСЏ РёР· РґРІСѓС… С‡Р°СЃС‚РµР№: РЅРѕР¶РєРё + СЃРёРґРµРЅСЊРµ Рё РѕС‚РґРµР»СЊРЅРѕ СЃРїРёРЅРєР°
     public void getCollidingBoundingBoxes(World world, int x, int y, int z, AxisAlignedBB aabb, ArrayList list)
     {
         int meta = world.getBlockMetadata(x, y, z) & 3;
