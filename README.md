@@ -1,9 +1,9 @@
 # Furniture Mod for Minecraft Beta 1.5_01
 
-(ENG) Adds a wooden table, stone table, coffee table, rotatable wooden chair, stool, bench, floor lamp, armchair, and connectable sofa to Minecraft Beta 1.5_01.
-You can sit on chairs, stools, benches, armchairs, and sofas.
+(ENG) Furniture Mod for Minecraft Beta 1.5_01 (v1.4) — adds 20 functional and decorative blocks: wooden, stone, and coffee tables, rotatable chairs, stools, connectable park benches, glowing floor lamps, armchairs, connectable sofas, working 27-slot storage (dresser, fridge, bedside table, wardrobe, bookcase, kitchen counter), sink with faucet, bathtub, sittable toilet, television, and carpets. Right-click any seat to sit down and click an adjacent seat to switch places without standing up. Requires Risugami's ModLoader for Beta 1.5_01.
 
-(RUS) Мод на мебель для Minecraft Beta 1.5_01: деревянный и каменный столы, журнальный столик, поворачивающийся деревянный стул, табуретка, скамейка, торшер, кресло и соединяющийся диван. На стулья, табуретки, скамейки, кресла и диваны можно садиться.
+(RUS) Мод на мебель для Minecraft Beta 1.5_01 (v1.4) — добавляет 20 функциональных и декоративных блоков: деревянный, каменный и журнальный столы, поворачивающиеся стулья, табуретки, соединяющиеся парковые скамейки, светящийся торшер, кресла, соединяющиеся диваны, рабочие хранилища на 27 слотов (комод, холодильник, прикроватная тумбочка, шкаф, книжный шкаф, кухонная тумба), раковину с краном, ванну, унитаз, телевизор и ковры. На любое сиденье можно сесть по ПКМ и мгновенно пересесть на соседнее место без вставания. Требуется Risugami's ModLoader для Beta 1.5_01.
+
 <img width="1366" height="712" alt="Снимок экрана (957)" src="https://github.com/user-attachments/assets/67ed2c07-e893-42fa-9e85-8b8b7548d958" />
 <img width="1365" height="714" alt="Снимок экрана (958)" src="https://github.com/user-attachments/assets/5524a3d9-6967-4725-a65a-d103c86fb8cf" />
 <img width="1366" height="706" alt="Снимок экрана (959)" src="https://github.com/user-attachments/assets/a7ae1b52-3390-4a5d-9317-7ee77f37d100" />
