@@ -4,15 +4,13 @@
 You can sit on chairs, stools, benches, armchairs, and sofas.
 
 (RUS) Мод на мебель для Minecraft Beta 1.5_01: деревянный и каменный столы, журнальный столик, поворачивающийся деревянный стул, табуретка, скамейка, торшер, кресло и соединяющийся диван. На стулья, табуретки, скамейки, кресла и диваны можно садиться.
+<img width="1366" height="712" alt="Снимок экрана (957)" src="https://github.com/user-attachments/assets/67ed2c07-e893-42fa-9e85-8b8b7548d958" />
+<img width="1366" height="706" alt="Снимок экрана (959)" src="https://github.com/user-attachments/assets/a7ae1b52-3390-4a5d-9317-7ee77f37d100" />
+<img width="1365" height="714" alt="Снимок экрана (958)" src="https://github.com/user-attachments/assets/5524a3d9-6967-4725-a65a-d103c86fb8cf" />
 
-<img width="1360" height="736" alt="Снимок экрана (887)" src="https://github.com/user-attachments/assets/4b5c7e81-bfa2-45fe-b6aa-5a522a8c18f9" />
-<img width="1366" height="732" alt="Снимок экрана (890)" src="https://github.com/user-attachments/assets/13d25fc2-71bf-4c2c-a10d-f8f8fd319c93" />
-<img width="1366" height="737" alt="Снимок экрана (889)" src="https://github.com/user-attachments/assets/a99b73e6-49c3-4fbc-a639-92b7a4786547" />
-<img width="1366" height="739" alt="Снимок экрана (888)" src="https://github.com/user-attachments/assets/1d41ea04-4fed-436b-aad5-4564411410ca" />
 ## Download / Скачать
 - Mod Releases: https://github.com
-- Latest File: `FurnitureMod-1.3-b1.5_01.jar`
-
+- Latest File: `FurnitureMod-1.4-b1.5_01.jar
 ## Requirements / Требования
 - Minecraft **Beta 1.5_01** (other versions are not supported / другие версии не поддерживаются)
 - **Risugami's ModLoader (`B1.5_01v4`)**: [Download from MCArchive](https://mcarchive.net/mods/modloader?gvsn=b1.5_01) нужен впн для рф⚠️
