@@ -5,9 +5,8 @@ You can sit on chairs, stools, benches, armchairs, and sofas.
 
 (RUS) Мод на мебель для Minecraft Beta 1.5_01: деревянный и каменный столы, журнальный столик, поворачивающийся деревянный стул, табуретка, скамейка, торшер, кресло и соединяющийся диван. На стулья, табуретки, скамейки, кресла и диваны можно садиться.
 <img width="1366" height="712" alt="Снимок экрана (957)" src="https://github.com/user-attachments/assets/67ed2c07-e893-42fa-9e85-8b8b7548d958" />
-<img width="1366" height="706" alt="Снимок экрана (959)" src="https://github.com/user-attachments/assets/a7ae1b52-3390-4a5d-9317-7ee77f37d100" />
 <img width="1365" height="714" alt="Снимок экрана (958)" src="https://github.com/user-attachments/assets/5524a3d9-6967-4725-a65a-d103c86fb8cf" />
-
+<img width="1366" height="706" alt="Снимок экрана (959)" src="https://github.com/user-attachments/assets/a7ae1b52-3390-4a5d-9317-7ee77f37d100" />
 ## Download / Скачать
 - Mod Releases: https://github.com
 - Latest File: `FurnitureMod-1.4-b1.5_01.jar
